@@ -6,7 +6,7 @@ ARG RUNTIME_IMAGE=gcr.io/distroless/cc-debian12:nonroot@sha256:9dac0a79194e45a7d
 FROM ${RUST_IMAGE} AS build
 
 ARG BOBBIN_REPO=https://tangled.org/tangled.org/core
-ARG BOBBIN_REF=77ca48d4c2c08d7ba24c7e6a8f7d412c242ddd6c
+ARG BOBBIN_REF=de438f6974b7c2e85635e25091d41acfeca6dbda
 
 RUN apt-get update \
  && apt-get install -y --no-install-recommends cmake \
